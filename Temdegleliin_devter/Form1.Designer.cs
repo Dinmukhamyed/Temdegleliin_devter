@@ -1,11 +1,9 @@
-﻿using System;
+﻿#nullable enable
+using System;
 using System.Drawing;
 using System.Windows.Forms;
-using System.Xml.Linq;
-using static System.Net.Mime.MediaTypeNames;
 
 namespace Temdegleliin_devter
-
 {
     partial class Form1
     {

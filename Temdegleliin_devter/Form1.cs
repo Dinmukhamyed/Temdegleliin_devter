@@ -5,7 +5,6 @@ using System.Linq;
 using System.Windows.Forms;
 
 namespace Temdegleliin_devter
-
 {
     public partial class Form1 : Form
     {

@@ -14,3 +14,4 @@ C:\Users\G_G\source\repos\Temdegleliin_devter\Temdegleliin_devter\obj\Debug\net9
 C:\Users\G_G\source\repos\Temdegleliin_devter\Temdegleliin_devter\obj\Debug\net9.0-windows\Temdegleliin_devter.pdb
 C:\Users\G_G\source\repos\Temdegleliin_devter\Temdegleliin_devter\obj\Debug\net9.0-windows\Temdegleliin_devter.genruntimeconfig.cache
 C:\Users\G_G\source\repos\Temdegleliin_devter\Temdegleliin_devter\obj\Debug\net9.0-windows\ref\Temdegleliin_devter.dll
+C:\Users\G_G\source\repos\Temdegleliin_devter\Temdegleliin_devter\obj\Debug\net9.0-windows\Temdegleliin_devter.sourcelink.json
